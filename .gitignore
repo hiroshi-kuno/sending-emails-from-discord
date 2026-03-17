@@ -1,0 +1,19 @@
+# 環境変数・秘匿情報
+.env
+
+# GCP サービスアカウントキー
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# ログ
+*.log

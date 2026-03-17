@@ -1,0 +1,6 @@
+discord.py==2.3.2
+google-cloud-firestore==2.19.0
+google-auth==2.38.0
+google-auth-oauthlib==1.2.1
+google-api-python-client==2.163.0
+python-dotenv==1.0.1
